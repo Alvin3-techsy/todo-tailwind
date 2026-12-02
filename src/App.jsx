@@ -117,7 +117,7 @@ function App() {
           </h1>
 
           <p className="mt-2 text-sm text-gray-500">
-            Organize your tasks and get things done.
+            Koordinasikan tugas mu hari ini.
           </p>
 
         </div>
